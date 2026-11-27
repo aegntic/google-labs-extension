@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover-16x9.jpg" alt="google-labs-extension — Google Suite Labs Extension for Agent Zero - Seamless integration with Google AI tools (Stitch, Whisk, Flow, MusicFX, ImageFX" width="100%" />
+</p>
+
 # Google Suite Labs Extension
 
 > **Access Google's Experimental AI Tools with Compound Workflows**
